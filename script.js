@@ -16,7 +16,7 @@ function change(){
 	var input=document.getElementById("user-input");
 	var list="document.getElementById"("name list");
 	var item=document.CreatElement("li");
-	item.textcontent=input.value;
+	item.textContent=input.value;
 	list.append(item);
 	input.value="";
 }
